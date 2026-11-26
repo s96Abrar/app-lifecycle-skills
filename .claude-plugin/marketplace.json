@@ -1,0 +1,12 @@
+{
+  "name": "app-lifecycle-skills",
+  "owner": { "name": "Abrar", "url": "https://github.com/s96Abrar" },
+  "plugins": [
+    {
+      "name": "app-lifecycle-skills",
+      "source": "./",
+      "description": "Nine skills that take an app from idea to launch and keep it secure afterwards.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "app-lifecycle-skills",
+  "version": "1.0.0",
+  "description": "Nine skills that take an app from idea to launch and keep it secure afterwards.",
+  "author": { "name": "Abrar", "url": "https://github.com/s96Abrar" },
+  "homepage": "https://github.com/s96Abrar/app-lifecycle-skills",
+  "repository": "https://github.com/s96Abrar/app-lifecycle-skills",
+  "license": "MIT",
+  "keywords": ["skills", "security", "sdlc", "launch", "performance", "ux"]
+}
