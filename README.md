@@ -35,9 +35,17 @@ Update later with `/plugin marketplace update app-lifecycle-skills`.
 
 ### skills.sh (Claude Code, Cursor, Codex and other agents)
 
+Needs Node.js. Installs into the current project by default; add `-g` to install for your user (every project).
+
 ```bash
-npx skills add s96Abrar/app-lifecycle-skills
+npx skills add s96Abrar/app-lifecycle-skills            # pick skills and agents interactively
+npx skills add s96Abrar/app-lifecycle-skills --list     # list the skills without installing
+npx skills add s96Abrar/app-lifecycle-skills -g --all   # all skills, all detected agents, no prompts
+npx skills add s96Abrar/app-lifecycle-skills -g -a claude-code -s '*' -y   # all skills, Claude Code only
+npx skills add s96Abrar/app-lifecycle-skills -s vibe-app-security-check     # one skill
 ```
+
+Update later with `npx skills update`. Remove with `npx skills remove <skill>`.
 
 ### Install script
 
