@@ -1,6 +1,10 @@
 {
   "name": "app-lifecycle-skills",
-  "owner": { "name": "Abrar", "url": "https://github.com/s96Abrar" },
+  "description": "App lifecycle skills: SDLC docs, security checks, UX states, performance and launch.",
+  "owner": {
+    "name": "Abrar",
+    "url": "https://github.com/s96Abrar"
+  },
   "plugins": [
     {
       "name": "app-lifecycle-skills",
